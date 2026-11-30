@@ -1,5 +1,7 @@
 # Superstore Sales & Profitability Analysis
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 **Business question:** where does this office-supplies retailer make and lose money,
 and what should management look at first?
 
